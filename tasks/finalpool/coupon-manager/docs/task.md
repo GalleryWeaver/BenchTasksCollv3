@@ -1,5 +1,4 @@
 # Task: coupon-manager
 
 ## Description
-Complete the implementation for coupon-manager
-
+Implement the coupon-manager feature as specified in the agent system prompt.
