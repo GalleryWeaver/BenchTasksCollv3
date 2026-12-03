@@ -1,5 +1,4 @@
 # Task: loyalty-program
 
 ## Description
-Complete the implementation for loyalty-program
-
+Implement the loyalty-program feature as specified in the agent system prompt.
