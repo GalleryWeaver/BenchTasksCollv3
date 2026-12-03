@@ -1,5 +1,4 @@
 # Task: price-tracker
 
 ## Description
-Complete the implementation for price-tracker
-
+Implement the price-tracker feature as specified in the agent system prompt.
