@@ -1,5 +1,4 @@
 # Task: discount-calculator
 
 ## Description
-Complete the implementation for discount-calculator
-
+Implement the discount-calculator feature as specified in the agent system prompt.
